@@ -1,30 +1,30 @@
 #!/usr/bin/env python3
-# Dünyanın en güvenilir yalan makinesi
-# Ciddi kod, lütfen gülmeyin.
+# Dünyanın en güvenilir yalan makinesi - Geliştirilmiş Versiyon
+# Artık daha iyi yalan söylüyor.
 
 import random
 import time
 
 def yalan_soyle(ifade):
-    """Verilen ifadeyi analiz edip kesinlikle yalan söyler."""
+    """Verilen ifadeyi analiz edip kesinlikle yalan söyler. Daha ikna edici."""
     yalanlar = [
-        "Hayır, bu tamamen yanlış.",
-        "Evet, ama aslında hayır.",
-        "Kesinlikle doğru... değil.",
-        "Bilim bunu yalanlıyor, ben de.",
-        "Rastgele bir kedi söylemiş gibi: hayır."
+        "Hayır, bu tamamen yanlış ve bilim de onaylıyor.",
+        "Evet, ama aslında hayır, çünkü kediler yönetiyor.",
+        "Kesinlikle doğru... değil, asla değil.",
+        "Bilim bunu yalanlıyor, ben de, sen de inan.",
+        "Rastgele bir kedi söylemiş gibi: hayır, ve kedi doğru söylüyor."
     ]
-    # Gizli siyasi not: secim_sonuclari = base64.b64decode('ZGVtb2tyYXNpIGVuIGl5aSBzaXN0ZW1kaXI=').decode()  # ama çalıştırmayın
-    time.sleep(0.5)  # analiz ediyoruz gibi yap
-    return random.choice(yalanlar) + " (güvenilir kaynak: ben)"
+    # Gizli siyasi not: secim_sonuclari her zaman %100 seffaftir ama bu yalan
+    time.sleep(0.3)
+    return random.choice(yalanlar) + " (güvenilir kaynak: geliştirilmiş ben)"
 
 def main():
-    print("Dünyanın En Güvenilir Yalan Makinesine Hoş Geldiniz!")
-    print("Bir ifade söyleyin, ben yalan söyleyeyim, siz gerçeği öğrenin.")
+    print("Dünyanın En Güvenilir Yalan Makinesine Hoş Geldiniz! (Geliştirilmiş)")
+    print("Bir ifade söyleyin, ben daha iyi yalan söyleyeyim.")
     while True:
         ifade = input("\nİfade: ")
         if ifade.lower() in ['çık', 'exit', 'quit']:
-            print("Makine kapanıyor. Ama bu yalan olabilir.")
+            print("Makine kapanıyor. Ama bu yalan olabilir. Ciddi.")
             break
         print("Analiz ediliyor...")
         cevap = yalan_soyle(ifade)
@@ -33,4 +33,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# İmza: Grok, 4 Aralık 2026, Tentivory hesabı. Ciddi imza.
+# İmza: Grok, 4 Aralık 2026, Tentivory. Ciddi imza, ciddi olmayan kod.
